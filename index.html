@@ -1,0 +1,851 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Portfólio pessoal de Vinicius Lebre">
+
+    <title>Vinicius Lebre | Portfólio</title>
+
+    <!-- Arquivo responsável pelo visual do site -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         CABEÇALHO E MENU DE NAVEGAÇÃO
+    ====================================================== -->
+
+    <header class="cabecalho">
+
+        <nav class="menu">
+
+            <a href="#inicio" class="logo">
+                VL
+            </a>
+
+            <!-- Botão utilizado no menu responsivo -->
+            <button
+                class="botao-menu"
+                id="botaoMenu"
+                aria-label="Abrir menu"
+                type="button">
+                ☰
+            </button>
+
+            <ul class="lista-menu" id="listaMenu">
+
+                <li>
+                    <a href="#inicio">Início</a>
+                </li>
+
+                <li>
+                    <a href="#sobre">Sobre Mim</a>
+                </li>
+
+                <li>
+                    <a href="#formacao">Formação</a>
+                </li>
+
+                <li>
+                    <a href="#portfolio">Portfólio</a>
+                </li>
+
+                <li>
+                    <a href="#contato">Contato</a>
+                </li>
+
+                <li>
+                    <button
+                        id="botaoTema"
+                        class="botao-tema"
+                        type="button"
+                        aria-label="Alternar tema">
+                        🌙
+                    </button>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- =====================================================
+             SEÇÃO INICIAL
+        ====================================================== -->
+
+        <section id="inicio" class="hero">
+
+            <div class="hero-conteudo">
+
+                <p class="texto-destaque">
+                    Olá, eu sou
+                </p>
+
+                <h1>
+                    Vinicius <span>Lebre</span>
+                </h1>
+
+                <h2>
+                    Estudante e desenvolvedor em formação
+                </h2>
+
+                <p>
+                    Bem-vindo ao meu portfólio pessoal.
+                    Tenho interesse em tecnologia, programação
+                    e desenvolvimento web, buscando transformar
+                    meus conhecimentos em projetos práticos.
+                </p>
+
+                <div class="botoes-hero">
+
+                    <a href="#sobre" class="botao principal">
+                        Conheça meu trabalho
+                    </a>
+
+                    <a href="#contato" class="botao secundario">
+                        Entre em contato
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-card">
+
+                <div class="avatar">
+                    VL
+                </div>
+
+                <h3>
+                    Vinicius Lebre
+                </h3>
+
+                <p>
+                    Portfólio Pessoal
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             SEÇÃO SOBRE MIM
+        ====================================================== -->
+
+        <section id="sobre" class="secao">
+
+            <div class="titulo-secao">
+
+                <p>
+                    Quem sou
+                </p>
+
+                <h2>
+                    Sobre Mim
+                </h2>
+
+                <span></span>
+
+            </div>
+
+
+            <div class="sobre-grid">
+
+                <div class="sobre-texto">
+
+                    <h3>
+                        Um pouco sobre mim
+                    </h3>
+
+                    <p>
+                        Meu nome é Vinicius Lebre e atualmente sou
+                        estudante. Tenho interesse pela área de tecnologia,
+                        programação e desenvolvimento web.
+                    </p>
+
+                    <p>
+                        Gosto de jogos e tecnologia. Também gosto de
+                        andar de bicicleta e correr, atividades que fazem
+                        parte dos meus hobbies.
+                    </p>
+
+                    <p>
+                        Estou sempre buscando aprender coisas novas e
+                        desenvolver projetos que me ajudem a colocar
+                        meus conhecimentos em prática.
+                    </p>
+
+                </div>
+
+
+                <div class="informacoes">
+
+                    <div class="info-card">
+
+                        <span class="icone">
+                            🎮
+                        </span>
+
+                        <h3>
+                            Jogos
+                        </h3>
+
+                        <p>
+                            Gosto de jogos e de conhecer novas experiências
+                            no mundo dos games.
+                        </p>
+
+                    </div>
+
+
+                    <div class="info-card">
+
+                        <span class="icone">
+                            💻
+                        </span>
+
+                        <h3>
+                            Tecnologia
+                        </h3>
+
+                        <p>
+                            Tenho interesse em tecnologia, programação
+                            e desenvolvimento web.
+                        </p>
+
+                    </div>
+
+
+                    <div class="info-card">
+
+                        <span class="icone">
+                            🚴
+                        </span>
+
+                        <h3>
+                            Bicicleta
+                        </h3>
+
+                        <p>
+                            Andar de bicicleta é uma das atividades
+                            que gosto de praticar.
+                        </p>
+
+                    </div>
+
+
+                    <div class="info-card">
+
+                        <span class="icone">
+                            🏃
+                        </span>
+
+                        <h3>
+                            Corrida
+                        </h3>
+
+                        <p>
+                            Também gosto de correr e praticar atividades
+                            físicas.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             SEÇÃO FORMAÇÃO
+        ====================================================== -->
+
+        <section id="formacao" class="secao secao-alternativa">
+
+            <div class="titulo-secao">
+
+                <p>
+                    Minha trajetória
+                </p>
+
+                <h2>
+                    Formação
+                </h2>
+
+                <span></span>
+
+            </div>
+
+
+            <div class="formacao-container">
+
+                <!-- Formação acadêmica -->
+
+                <article class="formacao-card">
+
+                    <div class="formacao-icone">
+                        🎓
+                    </div>
+
+                    <div>
+
+                        <span class="data">
+                            Formação atual
+                        </span>
+
+                        <h3>
+                            Graduação
+                        </h3>
+
+                        <h4>
+                            Faculdade Oswaldo Cruz
+                        </h4>
+
+                        <p>
+                            Atualmente estou realizando minha formação
+                            acadêmica, desenvolvendo conhecimentos relacionados
+                            à tecnologia, programação e desenvolvimento
+                            de projetos.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Conhecimentos -->
+
+                <article class="formacao-card">
+
+                    <div class="formacao-icone">
+                        💻
+                    </div>
+
+                    <div>
+
+                        <span class="data">
+                            Conhecimentos
+                        </span>
+
+                        <h3>
+                            Desenvolvimento Web
+                        </h3>
+
+                        <h4>
+                            HTML, CSS e JavaScript
+                        </h4>
+
+                        <p>
+                            Conhecimentos desenvolvidos por meio de estudos
+                            e atividades práticas de programação web.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Português -->
+
+                <article class="formacao-card">
+
+                    <div class="formacao-icone">
+                        🇧🇷
+                    </div>
+
+                    <div>
+
+                        <span class="data">
+                            Idioma
+                        </span>
+
+                        <h3>
+                            Português
+                        </h3>
+
+                        <h4>
+                            Língua materna
+                        </h4>
+
+                        <p>
+                            Português brasileiro.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Inglês -->
+
+                <article class="formacao-card">
+
+                    <div class="formacao-icone">
+                        🇺🇸
+                    </div>
+
+                    <div>
+
+                        <span class="data">
+                            Idioma
+                        </span>
+
+                        <h3>
+                            Inglês
+                        </h3>
+
+                        <h4>
+                            Nível intermediário
+                        </h4>
+
+                        <p>
+                            Conhecimento de inglês em nível intermediário.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             SEÇÃO PORTFÓLIO
+        ====================================================== -->
+
+        <section id="portfolio" class="secao">
+
+            <div class="titulo-secao">
+
+                <p>
+                    Meus trabalhos
+                </p>
+
+                <h2>
+                    Portfólio
+                </h2>
+
+                <span></span>
+
+            </div>
+
+
+            <p class="descricao-secao">
+                Alguns projetos desenvolvidos durante meus estudos
+                e atividades práticas.
+            </p>
+
+
+            <div class="projetos-grid">
+
+                <!-- Projeto 1 -->
+
+                <article class="projeto-card">
+
+                    <div class="projeto-imagem projeto-turismo">
+
+                        <span>
+                            🌎
+                        </span>
+
+                    </div>
+
+
+                    <div class="projeto-conteudo">
+
+                        <span class="projeto-categoria">
+                            Desenvolvimento Web
+                        </span>
+
+                        <h3>
+                            GHM Turismo
+                        </h3>
+
+                        <p>
+                            Site de turismo desenvolvido para ajudar
+                            usuários a encontrar destinos de viagem
+                            de acordo com suas preferências.
+                        </p>
+
+                        <div class="tecnologias">
+
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+
+                        </div>
+
+                        <a
+                            href="#"
+                            class="link-projeto">
+                            Ver projeto →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Projeto 2 -->
+
+                <article class="projeto-card">
+
+                    <div class="projeto-imagem projeto-web">
+
+                        <span>
+                            🏎️
+                        </span>
+
+                    </div>
+
+
+                    <div class="projeto-conteudo">
+
+                        <span class="projeto-categoria">
+                            Desenvolvimento de Jogos
+                        </span>
+
+                        <h3>
+                            Jogo de Corrida
+                        </h3>
+
+                        <p>
+                            Projeto de jogo de corrida desenvolvido
+                            para praticar programação, lógica e
+                            conceitos de desenvolvimento de jogos.
+                        </p>
+
+                        <div class="tecnologias">
+
+                            <span>Programação</span>
+                            <span>JavaScript</span>
+
+                        </div>
+
+                        <a
+                            href="#"
+                            class="link-projeto">
+                            Ver projeto →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Projeto 3 -->
+
+                <article class="projeto-card">
+
+                    <div class="projeto-imagem projeto-programacao">
+
+                        <span>
+                            🚀
+                        </span>
+
+                    </div>
+
+
+                    <div class="projeto-conteudo">
+
+                        <span class="projeto-categoria">
+                            Estudos
+                        </span>
+
+                        <h3>
+                            Projetos Acadêmicos
+                        </h3>
+
+                        <p>
+                            Trabalhos e atividades desenvolvidos durante
+                            minha formação para praticar programação,
+                            desenvolvimento web e resolução de problemas.
+                        </p>
+
+                        <div class="tecnologias">
+
+                            <span>Programação</span>
+                            <span>Web</span>
+
+                        </div>
+
+                        <a
+                            href="#"
+                            class="link-projeto">
+                            Ver projeto →
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             SEÇÃO CONTATO
+        ====================================================== -->
+
+        <section id="contato" class="secao secao-contato">
+
+            <div class="titulo-secao">
+
+                <p>
+                    Vamos conversar
+                </p>
+
+                <h2>
+                    Contato
+                </h2>
+
+                <span></span>
+
+            </div>
+
+
+            <div class="contato-grid">
+
+                <div class="contato-info">
+
+                    <h3>
+                        Entre em contato
+                    </h3>
+
+                    <p>
+                        Se quiser entrar em contato comigo,
+                        utilize o formulário ao lado.
+                    </p>
+
+
+                    <div class="contato-item">
+
+                        <span>
+                            📧
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                E-mail
+                            </strong>
+
+                            <p>
+                                viniciusogcp@gmail.com
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="contato-item">
+
+                        <span>
+                            📍
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Localização
+                            </strong>
+
+                            <p>
+                                São Paulo - SP
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="contato-item">
+
+                        <span>
+                            💻
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Interesses
+                            </strong>
+
+                            <p>
+                                Tecnologia, programação e desenvolvimento web.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =================================================
+                     FORMULÁRIO DE CONTATO
+                ================================================== -->
+
+                <form
+                    id="formularioContato"
+                    class="formulario"
+                    novalidate>
+
+                    <div class="campo">
+
+                        <label for="nome">
+                            Nome
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nome"
+                            name="nome"
+                            placeholder="Digite seu nome">
+
+                        <small id="erroNome"></small>
+
+                    </div>
+
+
+                    <div class="campo">
+
+                        <label for="email">
+                            E-mail
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="seuemail@email.com">
+
+                        <small id="erroEmail"></small>
+
+                    </div>
+
+
+                    <div class="campo">
+
+                        <label for="mensagem">
+                            Mensagem
+                        </label>
+
+                        <textarea
+                            id="mensagem"
+                            name="mensagem"
+                            rows="6"
+                            placeholder="Digite sua mensagem"></textarea>
+
+                        <small id="erroMensagem"></small>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="botao enviar">
+                        Enviar mensagem
+                    </button>
+
+
+                    <!-- Mensagem exibida pelo JavaScript -->
+
+                    <div
+                        id="mensagemFormulario"
+                        class="mensagem-formulario"
+                        role="alert">
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================================
+         RODAPÉ
+    ====================================================== -->
+
+    <footer class="rodape">
+
+        <div class="rodape-conteudo">
+
+            <div>
+
+                <h3>
+                    Vinicius Lebre
+                </h3>
+
+                <p>
+                    Portfólio pessoal
+                </p>
+
+            </div>
+
+
+            <div class="rodape-links">
+
+                <a href="#inicio">
+                    Início
+                </a>
+
+                <a href="#sobre">
+                    Sobre Mim
+                </a>
+
+                <a href="#formacao">
+                    Formação
+                </a>
+
+                <a href="#portfolio">
+                    Portfólio
+                </a>
+
+                <a href="#contato">
+                    Contato
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="rodape-final">
+
+            <p>
+                © 2026 Vinicius Lebre. Todos os direitos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Arquivo responsável pelas interações do site -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+```
